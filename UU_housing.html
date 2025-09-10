@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(235, 233, 233);
+
+        }
+
+        #header {
+            position: fixed;
+            background: #fff;
+            width: 90%;
+            height: 70px;
+            margin: 1% 0% 0% 5%;
+            z-index: 400;
+
+        }
+
+        #image {
+            width: 80px;
+            height: 90%;
+        }
+
+        #name {
+            font-size: 36px;
+            margin: 0% 0% 0% 1%;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+
+        #tag1 {
+            font-size: 24px;
+            text-decoration: none;
+            margin: 1% 0% 0% 25%;
+            color: rgb(33, 187, 151);
+        }
+
+        #tag {
+            font-size: 24px;
+            text-decoration: none;
+            margin: 1% 0% 0% 5%;
+            color: rgb(13, 13, 13);
+        }
+
+        #btn {
+            width: 100px;
+            height: 40px;
+            margin: 1% 0% 0% 5%;
+            background-color: rgb(33, 187, 151);
+            color: white;
+            border: 1px solid;
+
+        }
+
+        #head_item {
+            padding: 8px;
+            display: flex;
+        }
+
+        #left {
+            width: 50vw;
+            height: 80vh;
+            float: left;
+        }
+
+        .text1 {
+            font-size: 60px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            padding: 20% 5% 0% 10%;
+        }
+
+        .text2 {
+            font-size: 24px;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 3% 5% 0% 10%;
+        }
+
+        #btn2 {
+            width: 180px;
+            height: 60px;
+            font-size: 24px;
+            margin: 5% 5% 0% 10%;
+            background-color: rgb(33, 187, 151);
+            color: white;
+            border: 1px solid rgb(13, 13, 13);
+            border-radius: 15px;
+
+
+        }
+
+        #right {
+            width: 50vw;
+            height: 80vh;
+            float: right;
+            position: relative;
+        }
+
+        #image1 {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        #arrow1 {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-10%);
+            background-color: rgb(33, 187, 151);
+            left: -20px;
+            font-size: 24px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+        #arrow2{
+            position: absolute;
+            top: 50%;
+            transform: translateY(-110%);
+            background-color: rgb(33, 187, 151);
+            left: -20px;
+            font-size: 24px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        #footer {
+            height: 10vh;
+            width: 100vw;
+            background-color: rgb(33, 187, 151);
+            display: flex;
+
+        }
+
+        #srch {
+            width: 300px;
+            height: 50px;
+            margin: 1% 0% 0% 6%;
+            font-size: 24px;
+            padding: 2px;
+        }
+
+        #btn3 {
+            width: 180px;
+            height: 60px;
+            font-size: 24px;
+            margin: 1% 0% 0% 6%;
+            background-color: rgb(12, 78, 107);
+            color: white;
+            border: 1px solid rgb(13, 13, 13);
+            align-items: center;
+            border-radius: 15px;
+
+        }
+
+        #parent_left_right {
+            display: flex;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div id="header">
+        <div id="head_item">
+            <img src="/image/download.jpeg" id="image">
+            <p id="name">Uiu Housing</p>
+            <a href="#" id="tag1">Home</a>
+            <a href="#" id="tag">About</a>
+            <a href="#" id="tag">Property</a>
+            <a href="#" id="tag">Pages</a>
+            <a href="#" id="tag">Contact</a>
+            <button id="btn" type="button">Visit UCAM</button>
+        </div>
+    </div>
+    <div id="parent_left_right">
+
+        <div id="left">
+            <p class="text1">
+                Find A <span style="color: rgb(33,187,151);">Perfect Flat</span> for Teachers and Students
+            </p>
+            <p class="text2">
+                Amazing flats for teachers and students build with care to buy there flats.
+                please contact the UIU Housing office.
+            </p>
+            <button id="btn2" type="button">Explore UIU</button>
+        </div>
+        <div id="right">
+            <img src="/image/main.jpg" alt="image" id="image1">
+            <button id="arrow1">></button>
+            <button id="arrow2">
+                < </button>
+
+        </div>
+        <div>
+            
+        </div>
+
+    </div>
+
+    <div id="footer">
+        <input type="text" id="srch" placeholder="Search Keyword">
+        <select id="srch">
+            <option>product type</option>
+        </select>
+        <select id="srch">
+            <option>Location</option>
+        </select>
+        <button id="btn3" type="submit">Search</button>
+    </div>
+</body>
+
+</html>
