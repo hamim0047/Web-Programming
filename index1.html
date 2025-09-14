@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label >num-1:</label>
+    <input type="text" id="text1">
+    <br>
+    <label>num-2:</label>
+    <input type="text" id="text2">
+    <br>
+
+    <button id="btnplus" type="button"  onclick="nijerfunction('+')">+</button>
+    <button id="btnminus" type="button" onclick="nijerfunction('-')">-</button>
+    <button id="btnmulti" type="button" onclick="nijerfunction('*')">*</button>
+    <button id="btndiv" type="button" onclick="nijerfunction('/')">/</button>
+    <br>
+    <label>result :</label>
+    <input type="text" id="text3">
+    <br>
+</body>
+<script>
+    function nijerfunction(id){
+
+        let num1= Number(document.getElementById('text1').value);
+        let num2 = Number (document.getElementById("text2").value);
+        if (id==='+') {
+            let final = num1 + num2;
+            document.getElementById("text3").value = final;
+        }
+        if (id === '-') {
+            let final = num1 - num2;
+            document.getElementById("text3").value = final;
+        }
+        if (id === '*') {
+            let final = num1 * num2;
+            document.getElementById("text3").value = final;
+        }
+        if (id === '/') {
+            let final = num1 / num2;
+            document.getElementById("text3").value = final;
+        }
+        
+    }
+</script>
+</html>
